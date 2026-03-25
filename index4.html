@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{
+      font-family:Arial, sans-serif;
+      background:#f4f4f4;
+      color:#333;
+      line-height:1.6;
+    }
+    header{
+      background:#333;
+      color:#fff;
+      padding:20px 0;
+      text-align:center;
+    }
+    header h1{margin-bottom:10px;}
+    nav ul{
+      list-style:none;
+      display:flex;
+      justify-content:center;
+      gap:20px;
+    }
+    nav ul li a{
+      color:#fff;
+      text-decoration:none;
+      font-weight:bold;
+      transition:color .2s;
+    }
+    nav ul li a:hover{color:#ffcc00;}
+
+    section{
+      padding:40px 20px;
+      max-width:900px;
+      margin:auto;
+    }
+    .home{
+      text-align:center;
+    }
+    .home img{
+      width:150px;
+      height:150px;
+      border-radius:50%;
+      margin:20px 0;
+    }
+    .skills{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      justify-content:center;
+    }
+    .skill{
+      background:#fff;
+      border:1px solid #ddd;
+      padding:10px 20px;
+      border-radius:4px;
+    }
+    .about p{margin-bottom:10px;}
+    footer{
+      background:#333;
+      color:#fff;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My Portfolio</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="home">
+    <h2>Hello, I'm Manoj</h2>
+    <img src="https://via.placeholder.com/150" alt="Profile Photo">
+    <p>I'm a passionate web developer specializing in front-end and full-stack development. I love building interactive, responsive websites and applications.</p>
+    <div class="skills">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">React</div>
+      <div class="skill">Node.js</div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p><strong>Background:</strong> Enthusiastic developer with a strong interest in creating impactful digital experiences.</p>
+    <p><strong>Education:</strong> Bachelor of Computer Applications (BCA) and Master of Computer Applications (MCA).</p>
+    <p><strong>Experience:</strong> Worked on multiple projects involving responsive design, full-stack applications, and mentoring junior developers.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <p>Here are some of my featured projects:</p>
+    <ul>
+      <li>Responsive Landing Page</li>
+      <li>Stopwatch Web Application</li>
+      <li>Tic-Tac-Toe Game</li>
+      <li>Portfolio Website</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: Manoj@example.com</p>
+    <p>LinkedIn: linkedin.com/in/manoj</p>
+    <p>GitHub: github.com/manoj</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Manoj. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
